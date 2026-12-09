@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "289298525",
+    "conversation_id": "2122729335656509885",
+    "created_at": "2026-11-17T16:31:26.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T17:31:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122729335656509885"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/JensenHuang/st…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/JensenHuang/status/2122726005219737649",
+          "start": 11,
+          "url": "https://t.co/h3H76E1wrZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122729335656509885",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122726005219737649",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "老黄打赢复活赛了…… https://t.co/h3H76E1wrZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "289298525",
+        "conversation_id": "2122729335656509885",
+        "created_at": "2026-11-17T16:31:26.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:31:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122729335656509885"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JensenHuang/st…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/JensenHuang/status/2122726005219737649",
+              "start": 11,
+              "url": "https://t.co/h3H76E1wrZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122729335656509885",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122726005219737649",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老黄打赢复活赛了…… https://t.co/h3H76E1wrZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070631956824698880",
+        "conversation_id": "2122726005219737649",
+        "created_at": "2026-11-17T16:18:12.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:18:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122726005219737649"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122726005219737649",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Over the past week, I’ve been overwhelmed by the love and support of friends, industry colleagues, and people I've never met. Thank you to everyone who has shown kindness to my family and me. It means the world to me.\n\nI came to the United States 53 years ago, and becoming an American citizen is one of the greatest gifts and proudest moments of my life. NVIDIA has been my life’s work. Building it into the company it is today alongside my colleagues has been a privilege and an honor. Nowhere but in America could a company like NVIDIA be possible. I love our country, and I love NVIDIA.\n\nI did not live up to the standards expected of everyone at NVIDIA, and I have made serious mistakes in my personal life. I created problems for the Board that I deeply regret. I own my mistakes completely, and I am committed to cooperating with the Board’s independent investigation. \n\nSince my departure, I’ve seen an outpouring of calls from NVIDIA’s employees, investors, business partners, and customers for me to return as CEO. Many continue to reach out to me directly as the company navigates complex technology, market, competitive, and geopolitical dynamics. NVIDIA is a once-in-a-generation company. If the Board of Directors decides that my return is in the best interest of our shareholders, our employees, the company, and America, I would be honored to answer these calls and return as CEO.\n\nThank you again to everyone who has shared their good wishes. I am profoundly humbled by your support. To my family: I love you, and I will spend the rest of my life being worthy of yours.\n\nJensen"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1786,
+          "impression_count": 323808,
+          "like_count": 25841,
+          "quote_count": 1441,
+          "reply_count": 3695,
+          "retweet_count": 5103
+        },
+        "reply_settings": "everyone",
+        "text": "Over the past week, I’ve been overwhelmed by the love and support of friends, industry colleagues, and people I've never met. Thank you to everyone who has shown kindness to my family and me. It means the world to me.\n\nI came to the United States 53 years ago, and becoming an"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-04-28T11:50:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "非常好吃的饼酱/INTP/2006.11.06出厂/20+/轻度游戏爱好/ 東方/互fo私信/应急联系TG:https://t.co/92LpqENzXE 颓废中/提问箱在这↓/不回消息就是在上课/养的鱼：@jiandu2333",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 103,
+                "username": "jiandu2333"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/jiandu23333/",
+                "end": 77,
+                "expanded_url": "http://t.me/jiandu23333/",
+                "start": 54,
+                "url": "https://t.co/92LpqENzXE"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiandu23333",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiandu23333",
+                "start": 0,
+                "url": "https://t.co/uJDpdOo1uA"
+              }
+            ]
+          }
+        },
+        "id": "289298525",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2122729335656509885",
+        "name": "饼酱",
+        "pinned_tweet_id": "2118390792595308668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/289298525/1786377878",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056953754373787648/LG4lBeDA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 534,
+          "like_count": 19539,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 414
+        },
+        "url": "https://t.co/uJDpdOo1uA",
+        "username": "jiandu23333",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T22:17:36.000Z",
+        "description": "Founder of NVIDIA",
+        "id": "2070631956824698880",
+        "is_identity_verified": false,
+        "location": "Santa Clara",
+        "most_recent_tweet_id": "2122726005219737649",
+        "name": "Jensen Huang",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080613261674962944/OMXX4RJ3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1330955,
+          "following_count": 54,
+          "like_count": 1,
+          "listed_count": 4015,
+          "media_count": 7,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "JensenHuang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
