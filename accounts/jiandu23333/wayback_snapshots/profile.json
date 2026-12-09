@@ -1,19 +1,26 @@
 {
   "name": "饼酱",
   "username": "@jiandu23333",
-  "bio": "非常好吃的饼酱/INTP/2006.11.06出厂/19+/轻度游戏爱好/ 東方/互fo私信/应急联系TG:http://t.me/jiandu23333/ 颓废中/提问箱在这↓/不回消息就是在上课/",
+  "bio": "非常好吃的饼酱/INTP/2006.11.06出厂/20+/轻度游戏爱好/ 東方厨/互fo私信/应急联系TG:http://t.me/jiandu23333/ /提问箱在这↓/养的鱼：@jiandu2333",
   "location": "Hong Kong",
   "link": "https://ngl.link/jiandu23333",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "2057000915958485201",
   "bio_entities": {
+    "mentions": [
+      {
+        "end": 102,
+        "start": 91,
+        "username": "jiandu2333"
+      }
+    ],
     "urls": [
       {
         "display_url": "t.me/jiandu23333/",
-        "end": 77,
+        "end": 78,
         "expanded_url": "http://t.me/jiandu23333/",
-        "start": 54,
+        "start": 55,
         "url": "https://t.co/92LpqENzXE"
       }
     ]
